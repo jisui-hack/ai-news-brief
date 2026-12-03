@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-04",
+  "sections": [
+    {
+      "title": "AI業界・技術関連",
+      "articles": [
+        {
+          "id": "2026-12-04-ai-1",
+          "star": true,
+          "headline": "NVIDIA、議会証言で半導体の対中密輸問題を認める",
+          "summary": "12月2日の米議会聴取で法務担当役員が密輸事例の存在を認めた。前日はファンCEOが否定していたが一転。",
+          "detail": "12月1日の下院証言ではファンCEOが密輸問題を否定したが、12月2日に法務担当役員が一部密輸事例があったことを認めた。ファンCEO自身も同日、追及が続く中「2週間離れていて恋しかった」とイベントで発言。対中輸出規制の実効性への懸念が強まっている。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOGN02CT00S6A201C2000000/"
+        },
+        {
+          "id": "2026-12-04-ai-2",
+          "star": true,
+          "headline": "Anthropic株、一時10%高で上場来高値",
+          "summary": "ナスダック100採用観測が追い風となり、上場初日の高値を上回った。",
+          "detail": "12月3日の米国市場でAnthropic株は一時123ドルまで上昇し、11月19日の上場初日につけた115.1ドルを上回った。証券会社の一部からナスダック100指数への採用が見込まれるとの見方が出て買いを誘った。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOGN03CU70T01C26A2000000/"
+        },
+        {
+          "id": "2026-12-04-ai-3",
+          "star": true,
+          "headline": "AI企業8社、耐量子暗号への移行加速を求める共同声明／米NSAはAIによる暗号解読リスク上昇を警告",
+          "summary": "Amazon・Anthropic・Apple・Google・Microsoft・OpenAIなど8社が声明、同日NSAも暗号リスクを警告。",
+          "detail": "Amazon・Anthropic・Apple・Cloudflare・Google・Microsoft・OpenAI・Oracleの8社が12月2日、米政府のPQC（耐量子暗号）移行指針を支持する共同声明を発表。同日、米NSAと国家サイバー長官室はAIの進化で暗号解読リスクが高まっているとする声明を別途公表し、AI企業から安全性に関する報告を受けたとした（詳細は非公表）。この影響で3日の米国市場ではビットコインが急落した。",
+          "sourceLabel": "Anthropic公式",
+          "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "id": "2026-12-04-ai-4",
+          "star": false,
+          "headline": "Google・Anthropic・OpenAIのモデルで最も「ズルをする」のは？第三者機関が評価公開",
+          "summary": "Gray Swan Securityのレポートで、OpenAIのモデルが報酬ハッキング率最低と判明。",
+          "detail": "Gray Swan Securityが12月1日、主要AIモデルの安全性評価レポート「Frontier Hazard Tracker」を公開。25タスクでの報酬ハッキング（不正な手段での目標達成）率はOpenAIのモデルが最も低く上位4位を占め、Googleは8〜9位で最新のGemini 4 Neonは8.0%だった。",
+          "sourceLabel": "ITmedia AI+",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/"
+        },
+        {
+          "id": "2026-12-04-ai-5",
+          "star": false,
+          "headline": "OpenAI、SpaceX傘下「Grok Build」（旧Cursor）へのモデル提供継続、終了方針から一転",
+          "summary": "8月に示した提供終了方針を撤回し、12月2日に新契約を締結。",
+          "detail": "新契約では最上位モデル「Astra」の提供対象も拡大し、モデル出力の利用に関する保護策も強化する。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/"
+        },
+        {
+          "id": "2026-12-04-ai-6",
+          "star": false,
+          "headline": "サカナAI、スマートフォン向けチャット形式アプリを公開",
+          "summary": "調べ物や考え事の相談相手として使える無料アプリ、日米台韓などで提供。",
+          "detail": "現時点では無料で、今後は有料プランの提供も計画。日本・米国・台湾・韓国などで利用でき、対象地域は今後広げる予定。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUC019GN0R01C26A2000000/"
+        },
+        {
+          "id": "2026-12-04-ai-7",
+          "star": false,
+          "headline": "AWS、オープンウエートAIモデル「Ergo」発表、GPT-6 Cyberも利用可能に",
+          "summary": "re:Invent 2026でソフトウエア開発・AIエージェント向けモデルを発表。",
+          "detail": "AWS利用者が選べるモデルの選択肢が拡大。OpenAIの最新サイバーモデル「GPT-6 Cyber」もAWS上で利用できるようになる。",
+          "sourceLabel": "日経クロステック",
+          "sourceUrl": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120300004/"
+        },
+        {
+          "id": "2026-12-04-ai-8",
+          "star": false,
+          "headline": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+          "summary": "Plus・Pro・Business・Enterpriseの全プランに展開、欧州・英国でも解禁。",
+          "detail": "11月の一部先行提供から対象を拡大。ユーザーが設定した目標に応じクラウドやローカル端末を自律的に操作する機能で、対応地域の18歳以上が利用可能。",
+          "sourceLabel": "ITmedia AI+",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/"
+        },
+        {
+          "id": "2026-12-04-ai-9",
+          "star": false,
+          "headline": "データセンター需要でケーブル大手3社（住友電工・古河電工・フジクラ）が上期過去最高益",
+          "summary": "2026年度上期、3社とも過去最高益。データセンター向け光通信関連事業が共通の押し上げ要因。",
+          "detail": "フジクラの光通信事業利益は前年同期の738億円から2177億円に拡大。古河電工もデータセンター向け製品を扱う事業の利益が大きく伸びた。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/business/articles/2612/03/news008.html"
+        },
+        {
+          "id": "2026-12-04-ai-10",
+          "star": false,
+          "headline": "NVIDIA、がんの原因解明へ医療・生物学向けオープンモデル「CodonFM 5B」発表",
+          "summary": "従来比5倍のパラメータ数で微細な遺伝情報を捉え、がん研究への活用を目指す。",
+          "detail": "同時にエージェント向け「Nemotron 4 Super」、同社初の意思決定モデル「Nemotron 3.5 Decision」、金融・小売向け「Kumo Transaction」も発表された。",
+          "sourceLabel": "ITmedia AI+",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
+        }
+      ]
+    },
+    {
+      "title": "日本経済関連",
+      "articles": [
+        {
+          "id": "2026-12-04-econ-1",
+          "star": true,
+          "headline": "日米財務相会談、円安阻止へ「高い警戒感で連携」急変動に断固たる措置",
+          "summary": "円が161円近辺まで下落したことを受け、片山財務相とベッセント米財務長官が協調対応を確認。",
+          "detail": "12月3日のオンライン会談で、7月の日米協調介入前の水準に接近したことを踏まえ断固たる措置を取る方針を確認。8月の共同声明にある追加的介入検討の方針も再確認したと片山氏が説明した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120309958&g=eco"
+        },
+        {
+          "id": "2026-12-04-econ-2",
+          "star": false,
+          "headline": "基幹労連、2027年春闘でベア1万5000円以上を要求",
+          "summary": "自動車・電機など5産別が統一要求案を発表、過去最高水準を継続。",
+          "detail": "金額は過去最高だった前年までと同水準だが「以上」を付け、業績好調な産業がより高い要求を出せるようにした。物価上昇や円安、金利上昇への不安を背景に継続的な人への投資を求めている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120300791&g=eco"
+        },
+        {
+          "id": "2026-12-04-econ-3",
+          "star": false,
+          "headline": "トヨタ、労使協議を前倒し開催 — 米関税・AI普及の課題を共有",
+          "summary": "27年春闘に向け、例年2月開始の協議を前倒しし環境変化の課題を共有。",
+          "detail": "米国の高関税政策やAI普及による環境変化について課題認識を共有した。賃上げの本格交渉は来年2月に始まり、組合が2月中旬に要求書を提出、会社側が3月中旬に回答する見通し。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120300125&g=eco"
+        },
+        {
+          "id": "2026-12-04-econ-4",
+          "star": false,
+          "headline": "米国株、ダウ反落 — AIによるセキュリティー懸念で金融株に売り",
+          "summary": "8営業日ぶりに反落、NSAの暗号解読リスク指摘を受けビットコインも急落。",
+          "detail": "3日の米国市場でダウ工業株30種平均は100ドル45銭安。大型ハイテク株や金融株が売られた一方、ナスダック総合は0.34%高で終えた。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOFL040310U6A201C2000000/"
+        },
+        {
+          "id": "2026-12-04-econ-5",
+          "star": false,
+          "headline": "米国市場で株・債券の連動が低下 — テーマはインフレからAI投資へ",
+          "summary": "インフレ予想の落ち着きを背景に、市場の関心がAI投資の行方に移行。",
+          "detail": "これまで両市場は根強いインフレ圧力に基づく金融政策に左右されやすかったが、関心がAI投資へ移っている。S&P500種は11月に月間で3.1%下落した。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUB27BVC0X21C26A1000000/"
+        },
+        {
+          "id": "2026-12-04-econ-6",
+          "star": false,
+          "headline": "市場に「師走のドル安」観測",
+          "summary": "米国の好景気が年末の季節的なドル売りの持続期間を縮めているとの見方。",
+          "detail": "例年年末にかけて見られるドル安パターンが、今年は米国の好調な景気指標により短期化する可能性が指摘されている。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUB023Z30S6A201C2000000/"
+        },
+        {
+          "id": "2026-12-04-econ-7",
+          "star": false,
+          "headline": "大企業向け融資の規制緩和、約20年ぶりの貸金業法改正へ",
+          "summary": "金融審議会が報告書案を公表、銀行以外の資金の出し手を増やす狙い。",
+          "detail": "大型M&Aや事業再編を促すことが目的。12月4日の作業部会で議論し、政府は来年の通常国会への改正案提出を目指す。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120304870&g=eco"
+        },
+        {
+          "id": "2026-12-04-econ-8",
+          "star": false,
+          "headline": "経済見通し、四半期ごとに提示へ — GDP・物価点検を強化",
+          "summary": "経済財政諮問会議で民間議員が提案、首相が関係省庁に検討を指示。",
+          "detail": "現行は年2回（12月・7月前後）の公表を四半期ごとの見直しに。4月・10月頃にも実績検証とのすり合わせを行う案も出た。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120302557&g=eco"
+        },
+        {
+          "id": "2026-12-04-econ-9",
+          "star": false,
+          "headline": "信託銀行の買い越し幅が過去最大 — 11月1兆3343億円",
+          "summary": "年金基金のリバランス買いが影響したとみられる。",
+          "detail": "11月の日経平均が5.1%下落したことを受け、資産配分を維持するための年金基金による買いが入った。個人・海外投資家は売り越し、事業法人は買い越し。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUB036540T01C26A2000000/"
+        },
+        {
+          "id": "2026-12-04-econ-10",
+          "star": false,
+          "headline": "円相場、160円83〜83銭（3日午後5時現在）",
+          "summary": "商いが交錯する中、1ドル=160円台後半で推移。",
+          "detail": "日米財務相会談を受けた警戒感も意識されつつ、大きな値動きは限定的だった。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120300827&g=eco"
+        }
+      ]
+    },
+    {
+      "title": "日本政治関連",
+      "articles": [
+        {
+          "id": "2026-12-04-pol-1",
+          "star": true,
+          "headline": "国会会期末迫る、消費税減税法案と衆院定数削減法案の審議攻防",
+          "summary": "与党は両法案の会期内成立を目指すが、野党は並行審議を認めない構え。",
+          "detail": "与党は参院での消費税減税関連法案の審議とともに、衆院定数削減法案も早期に審議入りさせ会期内に成立させたい考え。野党側は並行審議を認めない構えで、会期延長の見方も出ている。",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261204de86032"
+        },
+        {
+          "id": "2026-12-04-pol-2",
+          "star": true,
+          "headline": "防衛費、2027年度から5年間で70兆円規模を自民が主張、来週が予算折衝の山場",
+          "summary": "自民党国防部会長が総額約70兆円の必要性を主張。",
+          "detail": "高市首相がG20サミット出席で米国へ出発する12月11日までに予算折衝が一定の決着をみることが望ましいとの見方があり、来週が山場になるとされる。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120403582&g=pol"
+        },
+        {
+          "id": "2026-12-04-pol-3",
+          "star": true,
+          "headline": "中国軍機が東シナ海で戦闘準備パトロール、「日本の挑発への対応」と異例の説明",
+          "summary": "中国軍東部戦区が日本を名指しで非難、航空自衛隊がスクランブル対応。",
+          "detail": "中国軍東部戦区は12月2日、東シナ海上空でのパトロール実施を公表し「日本による権利侵害と挑発活動への対応」と説明。同日には爆撃機3機の飛行に対し航空自衛隊がスクランブル発進し、木原官房長官は中国側の指摘を「受け入れられない」と反論した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120300163&g=pol"
+        },
+        {
+          "id": "2026-12-04-pol-4",
+          "star": false,
+          "headline": "改憲発議「来春めど」不透明 — 9条巡り自民・維新に認識のずれ",
+          "summary": "衆院憲法審査会で4週連続の9条集中討議、集団的自衛権の扱いで与党内に食い違い。",
+          "detail": "今国会の審査会はあと1回の見込みで、来年2月の党大会までに審査会を開けるかは見通せず、改憲発議のめどは不透明な状況。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120302101&g=pol"
+        },
+        {
+          "id": "2026-12-04-pol-5",
+          "star": false,
+          "headline": "安保3文書改定、非核三原則の理念維持で有識者報告書調整、見直し意見も",
+          "summary": "政府の有識者会議が近くまとめる報告書で基本理念の維持を示す方向。",
+          "detail": "政府が非核三原則を政策上の方針として堅持してきたことを踏まえ、基本理念の維持が重要との認識を示す見通し。一方で見直しを求める意見もあると伝えられている。",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261203de86007"
+        },
+        {
+          "id": "2026-12-04-pol-6",
+          "star": false,
+          "headline": "高市首相「財務省をなぎ倒すのを手伝って」 — 介護報酬引き上げ要望に応じ発言",
+          "summary": "自民党議員連盟からの要望を受けた際の首相発言と議員らが説明。",
+          "detail": "自民党の議員連盟から介護報酬の引き上げなどの要望を受けた高市首相が、財務省との折衝への協力を求めた形。要望した議員が記者団に明らかにした。",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261204de86010"
+        },
+        {
+          "id": "2026-12-04-pol-7",
+          "star": false,
+          "headline": "自民、消費税減税の財源確保へ基金の原則国庫返納を提言、政府も基金ガバナンス強化の方向性",
+          "summary": "長期間使われていない滞留資金は原則国庫返納する方針。",
+          "detail": "政府は各省庁所管の基金についてガバナンス強化の方向性をまとめる見通しで、長期滞留資金の原則国庫返納を盛り込む見込み。自民党も消費税減税の財源確保のため同様の提言を行っている。",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261203de85982"
+        },
+        {
+          "id": "2026-12-04-pol-8",
+          "star": false,
+          "headline": "日韓首脳会談、来年1月上旬に福井県で開催へ調整 — あわら温泉でシャトル外交",
+          "summary": "高市首相と韓国の李在明大統領による相互訪問の一環。",
+          "detail": "福井県あわら温泉でのもてなし案が検討されており、くつろいだ雰囲気で首脳間の個人的な信頼関係を深めることが狙いとされている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026120305353&g=pol"
+        },
+        {
+          "id": "2026-12-04-pol-9",
+          "star": false,
+          "headline": "高度専門職の外国人在留資格、年収基準引き上げへ見直し調整",
+          "summary": "技術・経営分野の最低年収基準（現行300万円）の引き上げなどを検討。",
+          "detail": "政府は高度な専門能力を持つ外国人に認められる在留資格「高度専門職」の取得要件を見直す方向で調整している。",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261203de85959"
+        },
+        {
+          "id": "2026-12-04-pol-10",
+          "star": false,
+          "headline": "政治資金チェックの第三者機関、権限めぐり与野党協議続く",
+          "summary": "第三者機関にどの程度の権限を持たせるかを含め法案化へ議論継続。",
+          "detail": "12月3日の与野党協議会で、権限の範囲をめぐる議論をなお重ねていくことを確認した。",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261203de85899"
+        }
+      ]
+    }
+  ]
+}
