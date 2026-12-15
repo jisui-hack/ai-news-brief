@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-16",
+  "sections": [
+    {
+      "title": "AI業界・技術関連",
+      "articles": [
+        {
+          "id": "2026-12-16-ai-1",
+          "star": true,
+          "headline": "Google、Muse・OpenAI対抗の自律型AIエージェントを無料公開",
+          "summary": "Gmail・カレンダー・ドライブと連携し、1つの会話で質問からアプリ横断の作業依頼までこなす新エージェントを無料提供開始。",
+          "detail": "毎朝の優先事項の要約や未払い請求書・ダブルブッキングの検知など能動的な提案も行い、重要操作の実行前には承認を求める。従来のタスク予約型「Tasks」とは異なり、会話内で自律的に動くのが特徴。米国・カナダ・豪州・韓国で先行公開され、日本は来年早々の展開を予定している。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/"
+        },
+        {
+          "id": "2026-12-16-ai-2",
+          "star": true,
+          "headline": "Sakana AI、コーディングエージェント「Sakana Code」をOSS公開",
+          "summary": "日本発のAIスタートアップが独自モデル「Fugu」最適化のコーディングエージェントをオープンソース公開。",
+          "detail": "コーディング支援に加え、資料や表計算からレポート・グラフも作成できる。コアエンジンとCLIをApache 2.0ライセンスでGitHub公開し、システムプロンプト書き換えやプラグイン拡張にも対応。当面はmacOSアプリとmacOS/Linux向けCLIで提供し、先着5000アカウントに10ドル分のクレジットを無料提供する。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/"
+        },
+        {
+          "id": "2026-12-16-ai-3",
+          "star": false,
+          "headline": "NEC「全員AIの部署」を外販へ——AI社員200体超",
+          "summary": "8月発足時17体だった社内AI組織が12月に200体超へ拡大、ノウハウの外販を目指す。",
+          "detail": "AIがAI社員を作る体制により、処理可能な依頼数は人手対応比で約14倍、1件あたりの作業時間は約8割削減したという。新しいAI社員の投入前には必ず人間の承認を挟む運用とし、12月には運用統括の「AIOC」を新設した。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html"
+        },
+        {
+          "id": "2026-12-16-ai-4",
+          "star": false,
+          "headline": "OpenAI、声でPCを操作する「Skydive」公開",
+          "summary": "画面を見ながら音声・テキスト指示でPC操作を代行する新機能、従来比最大26倍高速に。",
+          "detail": "デスクトップ映像をリアルタイムでモデルに渡す方式により応答速度が従来の操作方式比17〜26倍に向上し、ベンチマークでの作業時間は平均約11分から約2分に短縮された。まずmacOS版をChatGPT Pro・Business Premium向けに、日本を含む対応地域で順次提供する。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+        },
+        {
+          "id": "2026-12-16-ai-5",
+          "star": false,
+          "headline": "OpenAI、ChatGPTの「Chat」と「Work」を統合",
+          "summary": "これまで別タブだった通常会話とビジネス向け機能を一体化し、タブ切り替えが不要に。",
+          "detail": "統合に伴い利用枠の扱いも変更された。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/"
+        },
+        {
+          "id": "2026-12-16-ai-6",
+          "star": false,
+          "headline": "DeepSeek、「V4.1-Flash」更新版を公開——Huawei製GPUも併用学習",
+          "summary": "NVIDIA製に加えHuawei「Ascend 950DT」も用いて学習、RSI志向の能力を強化。",
+          "detail": "Ascend向けカーネル開発や分散並列処理、強化学習、ハーネス開発などAI開発そのものを支援する能力を強化したとしており、「RSI（再帰的自己改善）に向けた構築を進めている」と説明している。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/"
+        },
+        {
+          "id": "2026-12-16-ai-7",
+          "star": false,
+          "headline": "Claudeで「自分用スマホウィジェット」をすぐ作成可能に",
+          "summary": "簡単な指示でClaudeが個人用のスマホウィジェットを生成できる新機能を追加。",
+          "detail": "iPhone・Android双方に対応する。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/"
+        },
+        {
+          "id": "2026-12-16-ai-8",
+          "star": false,
+          "headline": "村田製作所社長、コンデンサーに1兆円投資「上振れも」",
+          "summary": "AIサーバー向け需要拡大を背景に、主力事業への設備投資計画が1兆円規模に達する可能性に言及。",
+          "detail": "AI活用による製造効率化も合わせて進める方針を示した。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUF156E30V11C26A2000000/"
+        },
+        {
+          "id": "2026-12-16-ai-9",
+          "star": false,
+          "headline": "動画生成AI「Kling 4.5 Preview」で“日本風アニメ”再現、ネットで話題に",
+          "summary": "中国発の動画生成AI新版で作った日本風アニメ映像のカメラワークの精巧さがSNSで話題。",
+          "detail": "「AIアニメもここまで来たか」との驚きの声が広がった。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/"
+        },
+        {
+          "id": "2026-12-16-ai-10",
+          "star": false,
+          "headline": "Anthropic共同創業者、Claude株の一部を米国の子どもに寄付",
+          "summary": "トム・ブラウン氏が、税優遇制度「トランプ口座」を通じ米国の子ども向けに保有株の一部寄付を表明。",
+          "detail": "対象は2022〜2026年生まれの米国の子ども（推計約2000万人）。他のテック企業も同様の動きを見せており、富の集中への反発を避ける狙いとの見方もある。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUB149090U6A211C2000000/"
+        }
+      ]
+    },
+    {
+      "title": "日本経済関連",
+      "articles": [
+        {
+          "id": "2026-12-16-econ-1",
+          "star": true,
+          "headline": "円、4カ月半ぶり162円台に下落",
+          "summary": "米利上げ継続観測でドル買いが進み、東京外為市場で円が一時162円台前半まで下落。",
+          "detail": "FRBのタカ派姿勢を背景とした米利上げ継続観測がドル買いを支えた。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUB047NG0U6A201C2000000/"
+        },
+        {
+          "id": "2026-12-16-econ-2",
+          "star": true,
+          "headline": "日経平均終値485円安——銀行株が弱気相場入り",
+          "summary": "15日の東京株式市場で日経平均は反落し485円安の5万8198円で終了。",
+          "detail": "米ハイテク株安を受け下げ幅は一時700円に迫る場面もあり、三菱UFJなど銀行株の下落も目立った。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOFL150QZTV11C26A2000000/"
+        },
+        {
+          "id": "2026-12-16-econ-3",
+          "star": false,
+          "headline": "ドル指数、1年9カ月ぶり高値",
+          "summary": "FRBの金融政策スタンスがタカ派的と受け止められ、ドル指数が約1年9カ月ぶりの高値に。",
+          "detail": "",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUB154ST0V11C26A2000000/"
+        },
+        {
+          "id": "2026-12-16-econ-4",
+          "star": false,
+          "headline": "日本国債、海外投資家が買い——長期金利2.5%に低下",
+          "summary": "海外勢の買いが入り長期金利が2.5%まで低下。",
+          "detail": "財政拡大観測を背景に金利が急騰した、いわゆる「骨太ショック」前の水準を意識する声がある。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUB151XT0V11C26A2000000/"
+        },
+        {
+          "id": "2026-12-16-econ-5",
+          "star": false,
+          "headline": "ニデック、不正会計問題の決算2期分を16日公表",
+          "summary": "不正会計などを理由に発表を延期していた決算2期分を16日に公表すると発表。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121501166&g=eco"
+        },
+        {
+          "id": "2026-12-16-econ-6",
+          "star": false,
+          "headline": "パーク24、西川社長が引責辞任——23年ぶり社長交代",
+          "summary": "会員情報漏えい問題の責任を取り西川光一社長が辞任、後任に実貴氏が就任。",
+          "detail": "社長交代は23年ぶりとなる。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121501235&g=eco"
+        },
+        {
+          "id": "2026-12-16-econ-7",
+          "star": false,
+          "headline": "いよぎんHDと愛媛銀、来年4月統合で最終合意",
+          "summary": "両行は来年4月の経営統合について最終合意したと発表した。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121501189&g=eco"
+        },
+        {
+          "id": "2026-12-16-econ-8",
+          "star": false,
+          "headline": "ルネサス、シャープ亀山第2工場を850億円で買収",
+          "summary": "液晶パネル工場だった亀山第2工場を買収し、パワー半導体の生産拠点として活用する計画。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121501105&g=eco"
+        },
+        {
+          "id": "2026-12-16-econ-9",
+          "star": false,
+          "headline": "トキエア、民事再生法の適用申請",
+          "summary": "新潟を拠点とする地域航空会社トキエアが経営不振を理由に民事再生法の適用を申請。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121500662&g=eco"
+        },
+        {
+          "id": "2026-12-16-econ-10",
+          "star": false,
+          "headline": "スマートニュース上場、初値は公開価格比7.5%安",
+          "summary": "東証に新規上場したスマートニュースの初値が公開価格を7.5%下回った。",
+          "detail": "個人投資家のIPO離れを印象付ける結果となった。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUC155MY0V11C26A2000000/"
+        }
+      ]
+    },
+    {
+      "title": "日本政治関連",
+      "articles": [
+        {
+          "id": "2026-12-16-pol-1",
+          "star": true,
+          "headline": "高市首相、G20で習近平主席と握手",
+          "summary": "台湾有事発言後初の接触。甘粛省地震への弔意も伝えた。",
+          "detail": "マイアミで開催のG20サミット初日セッション開始前、高市首相が歩み寄り習主席と握手し「再会のあいさつ」を交わした。台湾有事発言以降冷え込んでいた日中関係の中、11月の深圳APECに続く接触となったが、今回の訪問で日中首脳会談は設定されなかった。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121500188&g=pol"
+        },
+        {
+          "id": "2026-12-16-pol-2",
+          "star": true,
+          "headline": "安保3文書改定、原潜導入「検討し結論」明記へ",
+          "summary": "新型潜水艦に1.3兆円を計上する見通し。中国・北朝鮮の軍備増強を踏まえ反撃能力強化を図る。",
+          "detail": "改定作業中の安保3文書に、原子力潜水艦の導入可否を検討し速やかに結論を得る方針を明記する調整が進む。防衛力整備計画には長射程ミサイル搭載の新型潜水艦建造費など約1.3兆円を計上する見通し。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121501162&g=pol"
+        },
+        {
+          "id": "2026-12-16-pol-3",
+          "star": false,
+          "headline": "G20サミット、首脳宣言の採択に調整難航",
+          "summary": "米関税政策やロシアのウクライナ侵攻への対応を巡り各国の立場が対立。",
+          "detail": "閉幕を控えたG20サミットで首脳宣言の文言調整が難航している。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121500985&g=pol"
+        },
+        {
+          "id": "2026-12-16-pol-4",
+          "star": false,
+          "headline": "政府とOpenAI、サイバー防御で覚書——未公開脆弱性情報を共有",
+          "summary": "内閣サイバーセキュリティセンター（NCO）とOpenAIが協力覚書を締結。",
+          "detail": "OpenAIが把握する未公開の脆弱性情報やAI悪用の傾向の共有、OpenAI社員による政府職員への研修、重要インフラ事業者への知見提供などが盛り込まれた。古川サイバー安全保障担当相とOpenAIのクワン最高戦略責任者がデジタル庁で協議した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121501283&g=pol"
+        },
+        {
+          "id": "2026-12-16-pol-5",
+          "star": false,
+          "headline": "日英首脳、戦闘機共同開発の推進を確認",
+          "summary": "次期戦闘機の共同開発事業について、両国首脳が引き続き推進する方針を確認。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121500215&g=pol"
+        },
+        {
+          "id": "2026-12-16-pol-6",
+          "star": false,
+          "headline": "衆院定数削減法案、審議入りで与野党合意",
+          "summary": "参院特別委員会で、政治資金規正法強化法案に続き定数削減法案の審議入りに合意。",
+          "detail": "日程は未定だが、自民・維新は会期内成立を目指す方針。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121501096&g=pol"
+        },
+        {
+          "id": "2026-12-16-pol-7",
+          "star": false,
+          "headline": "民改・小川代表、立憲との会派再結集に意欲",
+          "summary": "国民民主党（民改）の小川淳也代表が「早ければ年内」の立憲との結集に言及。",
+          "detail": "遅くとも統一地方選後の実現に意欲を示した。",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261215de92147"
+        },
+        {
+          "id": "2026-12-16-pol-8",
+          "star": false,
+          "headline": "自民党総裁選、党員投票年齢を18歳以上に引き下げ検討",
+          "summary": "自民党は総裁選で党員が投票できる年齢要件の引き下げ方向で検討に入った。",
+          "detail": "",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261215de92070"
+        },
+        {
+          "id": "2026-12-16-pol-9",
+          "star": false,
+          "headline": "高市首相「対中、協調対応が必要」",
+          "summary": "G20初日討議で、高市首相は中国を念頭に各国の協調対応の必要性を訴えた。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121500186&g=pol"
+        },
+        {
+          "id": "2026-12-16-pol-10",
+          "star": false,
+          "headline": "全国知事会、消費減税の地方負担「やむを得ない」の声多く",
+          "summary": "消費減税に伴う低所得者向け支援金の財源を巡り、地方負担について知事会で意見が相次いだ。",
+          "detail": "",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261215de92069"
+        }
+      ]
+    }
+  ]
+}
