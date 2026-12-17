@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-17",
+  "sections": [
+    {
+      "title": "AI業界・技術関連",
+      "articles": [
+        {
+          "id": "2026-12-17-ai-1",
+          "star": true,
+          "headline": "ロシアの組織、Claudeを悪用し偽求人でウクライナ戦場へ勧誘",
+          "summary": "Anthropic・OpenAI・Metaが揃って関連アカウント停止などの対処を実施。",
+          "detail": "ロシアの組織が非戦闘職を装った偽の求人広告とAIボットによる応対、監視アプリの配布を組み合わせ、外国人をロシア軍の戦場へ送り込もうとしていたことが判明した。Anthropicは関連アカウントを停止し新たな検知手法を導入して各国政府と情報共有、OpenAIもアカウントを停止、Metaは同種ネットワークを削除した。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/"
+        },
+        {
+          "id": "2026-12-17-ai-2",
+          "star": true,
+          "headline": "「Claude for Outlook」正式提供",
+          "summary": "Excel・PowerPoint・Wordに続き主要Office統合が完成、全有料プランで利用可能に。",
+          "detail": "Outlookのサイドバーから未読メールの整理、要約、返信案の作成、空き時間の確認などができる機能。パブリックβを経て正式版となった。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/"
+        },
+        {
+          "id": "2026-12-17-ai-3",
+          "star": false,
+          "headline": "米4州、OpenAI・Anthropic・Google・Meta・スペースXを提訴",
+          "summary": "高リスクAIの安全性が確保されるまで訓練・公開を停止するよう求める訴え。",
+          "detail": "ニューメキシコ州など米4州の司法長官が連邦地裁に提訴した。開発中の高リスクなAIについて安全性確認が取れるまで開発・公開を進めないよう求めている。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOGN16CED0W6A211C2000000/"
+        },
+        {
+          "id": "2026-12-17-ai-4",
+          "star": false,
+          "headline": "Meta、動画・画像生成AI新版「Muse Video 2」「Muse Image 2」公開",
+          "summary": "せりふ・効果音付きの動画生成や、より写実的な画像生成に対応。",
+          "detail": "Muse Video 2はせりふ・効果音付きの4〜30秒の動画を生成でき、登場人物や照明の一貫性を保った複数シーンの長編動画も制作できる。Muse Image 2は人物・商品の写実性や画像内の文字描画、複数画像間の一貫性を高めた。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/"
+        },
+        {
+          "id": "2026-12-17-ai-5",
+          "star": false,
+          "headline": "Google、子ども向け安全対策怠ったとして米FTCと和解",
+          "summary": "制裁金1620億円を支払い、AI抜き検索も選択可能にする。",
+          "detail": "FTCはGoogleのAIサービスが13歳未満への安全対策を怠ったとして提訴し、和解に至った。Googleは制裁金10億ドルを支払い、保護者・学校がAI機能を外した検索を選べるようにする。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOGN16CZ20W6A211C2000000/"
+        },
+        {
+          "id": "2026-12-17-ai-6",
+          "star": false,
+          "headline": "Google、サイバー防御特化AI「Gemini Titanium」発表",
+          "summary": "脆弱性発見ベンチマークで92.2%、Chromeテストでは競合の5倍の実績。",
+          "detail": "脆弱性の発見・検証、侵入テスト、修正パッチ生成、マルウェアのリバースエンジニアリングに対応。Chromeセキュリティチームのテストでは競合モデルの5倍の脆弱性(うち140件は未知)を発見・検証した。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+        },
+        {
+          "id": "2026-12-17-ai-7",
+          "star": false,
+          "headline": "Google、全二重対話AIモデル「Gemini Live Duplex 1」発表",
+          "summary": "話しながら同時に聞き、状況に応じて反応する全二重会話を実現。",
+          "detail": "",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004104/"
+        },
+        {
+          "id": "2026-12-17-ai-8",
+          "star": false,
+          "headline": "The New York Times、GoogleとAIコンテンツ契約",
+          "summary": "NYTがGoogleのAI製品向けに自社記事を提供する契約を締結。",
+          "detail": "",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/"
+        },
+        {
+          "id": "2026-12-17-ai-9",
+          "star": false,
+          "headline": "OpenAI、数学の未解決問題「ビール予想」を解決と発表",
+          "summary": "賞金100万ドルがかかる難問、AIが構築した新理論を応用。",
+          "detail": "フェルマーの最終定理を発展させた「ビール予想」を、AIが構築した新しい数学理論を応用して解決したと発表。外部専門家の検証で証明の正しさも確認されたという。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOSG1663W0W6A211C2000000/"
+        },
+        {
+          "id": "2026-12-17-ai-10",
+          "star": false,
+          "headline": "Google、Mac版「Gemini」のPC操作自動化機能を日本でも無料提供開始",
+          "summary": "「computer use」機能を日本の利用者にも無料で提供開始。",
+          "detail": "",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/"
+        }
+      ]
+    },
+    {
+      "title": "日本経済関連",
+      "articles": [
+        {
+          "id": "2026-12-17-econ-1",
+          "star": true,
+          "headline": "日銀、17日から決定会合——植田総裁、戦後最多7回目の利上げへ",
+          "summary": "政策金利を0.25%引き上げ1.5%とする見通し。",
+          "detail": "17日から2日間の金融政策決定会合を開く。植田和男総裁にとって戦後の歴代総裁で最多となる7回目の利上げで、中立金利の水準を探りながら来年も緩やかな利上げを続ける方針とされる。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121600946&g=eco"
+        },
+        {
+          "id": "2026-12-17-econ-2",
+          "star": true,
+          "headline": "日経平均、17日前場は1491円高の5万9525円",
+          "summary": "AI半導体全面高で反発、一時の上げ幅は1500円に迫る。",
+          "detail": "米半導体株高を受けAI半導体関連が全面高となり、日経平均は大幅に反発した。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOFL171OJ0X11C26A2000000/"
+        },
+        {
+          "id": "2026-12-17-econ-3",
+          "star": false,
+          "headline": "円相場、162円13〜15銭——17日午前",
+          "summary": "東京外為市場で円は162円台前半で推移。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121700309&g=eco"
+        },
+        {
+          "id": "2026-12-17-econ-4",
+          "star": false,
+          "headline": "個人金融資産2522兆円——9月末、過去最高を更新",
+          "summary": "日銀統計によると9月末時点の個人金融資産は過去最高を更新。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121700307&g=eco"
+        },
+        {
+          "id": "2026-12-17-econ-5",
+          "star": false,
+          "headline": "11月貿易赤字1兆2166億円——原油の輸入額増で",
+          "summary": "財務省発表の11月貿易統計で、原油輸入額増加を背景に赤字拡大。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121600402&g=eco"
+        },
+        {
+          "id": "2026-12-17-econ-6",
+          "star": false,
+          "headline": "10月機械受注0.5%増——AI関連が好調",
+          "summary": "内閣府発表の10月機械受注統計で、AI関連需要が下支え。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121600404&g=eco"
+        },
+        {
+          "id": "2026-12-17-econ-7",
+          "star": false,
+          "headline": "JTと米社、英インペリアルの買収提案引き上げ——5.9兆円に",
+          "summary": "インペリアル・ブランズが拒否したことを受け買収案を引き上げた。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121700312&g=eco"
+        },
+        {
+          "id": "2026-12-17-econ-8",
+          "star": false,
+          "headline": "ニデック、監査法人が中間財務諸表に意見不表明",
+          "summary": "不正会計問題を抱えるニデックについて、監査法人が判断を示さず。",
+          "detail": "上場維持の是非を巡る審査が続く。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121600999&g=eco"
+        },
+        {
+          "id": "2026-12-17-econ-9",
+          "star": false,
+          "headline": "11月訪日客362万人——紅葉シーズンで過去最高",
+          "summary": "政府観光局発表、紅葉シーズンの需要増で過去最高を記録。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121601034&g=eco"
+        },
+        {
+          "id": "2026-12-17-econ-10",
+          "star": false,
+          "headline": "エーザイCEOに内藤景介氏——39年ぶり交代",
+          "summary": "内藤晴夫氏は会長に退き、39年ぶりのトップ交代。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121601074&g=eco"
+        }
+      ]
+    },
+    {
+      "title": "日本政治関連",
+      "articles": [
+        {
+          "id": "2026-12-17-pol-1",
+          "star": true,
+          "headline": "安保3文書改定、原潜導入「2027年度めど結論」明記で自民・維新合意",
+          "summary": "18日にも閣議決定へ。新型潜水艦導入の検討時期を初めて明示。",
+          "detail": "原子力潜水艦の導入可否について、従来の「速やかに」から「2027年度をめどに結論を得る」と時期を明示する形に変更し、日本維新の会の要望を反映した。与党実務者は政府案で合意し、非核三原則や米国の核の傘を含む拡大抑止の協議体設置も決めた。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121700415&g=pol"
+        },
+        {
+          "id": "2026-12-17-pol-2",
+          "star": true,
+          "headline": "G20サミット閉幕、「ドラル宣言」に中国念頭の輸出規制回避求める文言",
+          "summary": "ブラジルが同意せず、全会一致の採択とはならなかった。",
+          "detail": "議長国・米国が公表した「ドラル宣言」は、重要鉱物の輸出管理を強める中国を念頭に各国へ不要な輸出規制を控えるよう求める文言を明記した。ブラジルは気候変動対策などが討議から外れたことを理由に同意しなかった。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121600245&g=pol"
+        },
+        {
+          "id": "2026-12-17-pol-3",
+          "star": false,
+          "headline": "高市首相、トランプ氏と会談・習主席とは立ち話",
+          "summary": "米中接近を警戒、日中首脳会談は見通せず。",
+          "detail": "マイアミでトランプ米大統領と約35分間会談し日米同盟を確認、米中首脳会談を前に日本の立場を伝達した。習近平主席とは立ち話で中国の地震への支援を打診したが、正式な首脳会談は実現しなかった。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121600989&g=pol"
+        },
+        {
+          "id": "2026-12-17-pol-4",
+          "star": false,
+          "headline": "陸自隊員の私的訓練死亡事件、傷害容疑で5人逮捕",
+          "summary": "小泉防衛相「最大の危機感」、官房長官「極めて遺憾」と表明。",
+          "detail": "長野県での「私的訓練」中に陸自隊員(25)が死亡した事件で、県警は主催した元隊員の会社役員と現役隊員4人の計5人をむちや竹刀を使った暴行の疑いで逮捕した。",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261217de92764"
+        },
+        {
+          "id": "2026-12-17-pol-5",
+          "star": false,
+          "headline": "韓国軍、北朝鮮が黄海に短距離弾道ミサイル発射と発表",
+          "summary": "韓国軍が北朝鮮のミサイル発射を確認したと発表。",
+          "detail": "",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261216de92609"
+        },
+        {
+          "id": "2026-12-17-pol-6",
+          "star": false,
+          "headline": "小沢系5議員、年内新党へ——立民に離党届",
+          "summary": "国民民主党との再結集機運に水を差す形に。",
+          "detail": "小沢一郎氏系の国会議員5人が立憲民主党に離党届を提出し、年内の新党結成を目指す方針を示した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121600608&g=pol"
+        },
+        {
+          "id": "2026-12-17-pol-7",
+          "star": false,
+          "headline": "日台、供給網連携強化へ包括枠組み",
+          "summary": "経済協力の包括的な枠組みを通じサプライチェーン連携を強化する方針。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121600834&g=pol"
+        },
+        {
+          "id": "2026-12-17-pol-8",
+          "star": false,
+          "headline": "東京と地方の税収格差是正——再配分割合を約52%に引き上げへ",
+          "summary": "高市首相と小池都知事が会談し、法人事業税の再配分割合引き上げを協議。",
+          "detail": "",
+          "sourceLabel": "NHK",
+          "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261217de92873"
+        },
+        {
+          "id": "2026-12-17-pol-9",
+          "star": false,
+          "headline": "租特適用、上位10社の社名公表——中小の交際費上限引き上げで合意",
+          "summary": "租税特別措置の適用上位10社の社名公表と引き換えに中小企業優遇を拡充。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121601228&g=pol"
+        },
+        {
+          "id": "2026-12-17-pol-10",
+          "star": false,
+          "headline": "中小税優遇縮小で3000億円——防衛財源捻出",
+          "summary": "政府・与党は中小企業向け税優遇の縮小で防衛財源を捻出する方向。",
+          "detail": "",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121601152&g=pol"
+        }
+      ]
+    }
+  ]
+}
