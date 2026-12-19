@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-19",
+  "sections": [
+    {
+      "title": "AI業界・技術関連",
+      "articles": [
+        {
+          "id": "2026-12-19-ai-1",
+          "star": true,
+          "headline": "Google、新モデル「Gemini Helium」発表",
+          "summary": "11月発表の「Gemini 4 Hydrogen」を改良した高速・低コストの汎用モデルで、無料ユーザーにも提供。",
+          "detail": "コーディングや複数エージェントの並列処理、日常の複雑なタスクを想定した設計。同クラス首位級のベンチマークスコアと100万トークンのコンテキストウィンドウを備え、無料版Geminiアプリと開発者向けAPIの両方で利用できる。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/"
+        },
+        {
+          "id": "2026-12-19-ai-2",
+          "star": true,
+          "headline": "Anthropic、「Claude Conjectures」発表",
+          "summary": "Claudeがゲノムデータを解析し数万件の仮説を創出、検証のため最大1億ドルの助成金プログラムも用意。",
+          "detail": "Claudeのエージェントチームが公開ゲノムデータを解析し、数万件の候補発見のうち数百件を公開カタログで共有した。これらはまだ実験で確認されていない「推測」であり、研究者による検証を促すのが狙い。AIが新しい科学的仮説を生み出せるかという論点への一つの答えとして位置付けられている。",
+          "sourceLabel": "Anthropic公式",
+          "sourceUrl": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "id": "2026-12-19-ai-3",
+          "star": true,
+          "headline": "Anthropic、AI研究への安全対策を拡大",
+          "summary": "次期Opusモデル以降、LLMの事前学習手法に関する研究をブロックし開発加速を抑制。",
+          "detail": "計算効率の改善により少ない計算資源で強力なモデルを作れるようになり、AIを使えばその改良自体を短時間で発見できる点を踏まえた措置。危険なモデルの拡散や人間が制御しきれない開発競争、中国との差の縮小を防ぐ狙いと説明している。",
+          "sourceLabel": "Anthropic公式",
+          "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "id": "2026-12-19-ai-4",
+          "star": false,
+          "headline": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に",
+          "summary": "OpenAIの新モデルがCopilot上で従量課金方式により利用できるようになった。",
+          "detail": "Microsoft CopilotにOpenAIの新モデル「GPT-6.3 Astra」が追加され、従量課金で利用できる。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/"
+        },
+        {
+          "id": "2026-12-19-ai-5",
+          "star": false,
+          "headline": "Anthropic調査、AIエージェント導入遅延の主因は「インフラ未整備」",
+          "summary": "調査対象エンジニア15人中14人が、着手時点で必要インフラが未整備だったと回答。",
+          "detail": "あるクライアントではデータアクセス確保に約5カ月、別のクライアントではMCPサーバー構築に約2カ月を要した例が報告された。Anthropicは、API権限・テストデータ・MCPゲートウェイなどの前提条件を早期かつ並行して準備するよう推奨している。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html"
+        },
+        {
+          "id": "2026-12-19-ai-6",
+          "star": false,
+          "headline": "Claude、PCアプリへの音声入力「クイック入力」提供開始",
+          "summary": "ほぼ全てのPCアプリで声による文章入力が可能になり、対面会話の音声翻訳機能も搭載。",
+          "detail": "音声で文章を入力できる「クイック入力」機能に加え、対面会話をその場で音声翻訳する機能も追加された。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/"
+        },
+        {
+          "id": "2026-12-19-ai-7",
+          "star": false,
+          "headline": "Meta「Muse」、ボイスモードを日本で提供開始",
+          "summary": "ビデオ通話のように会話できる新機能で、21種の声から選べる。",
+          "detail": "MetaのAIアシスタント「Muse」にボイスモードが追加され、日本でも利用可能になった。「爽やかな自転車」など21種の声から選べる。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/"
+        },
+        {
+          "id": "2026-12-19-ai-8",
+          "star": false,
+          "headline": "「国産AI開発プロジェクト」初の成果、Noetraが LLM2種を無償提供",
+          "summary": "非商用・国内組織限定でLLM2種を無償公開。",
+          "detail": "国産AI開発プロジェクトの一環として、Noetraが開発した大規模言語モデル2種を非商用かつ国内組織限定で無償公開した。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/"
+        },
+        {
+          "id": "2026-12-19-ai-9",
+          "star": false,
+          "headline": "AIによるサイバー攻撃が深刻化、ゼロデイを11分で発見・悪用する事例も",
+          "summary": "従来は数日〜数週間かかっていた脆弱性の発見・悪用がAIエージェントにより11分で行われた。",
+          "detail": "AIエージェントを使った攻撃の高速化が進み、ゼロデイ脆弱性の発見から悪用までが11分で行われた事例が報告された。",
+          "sourceLabel": "日経クロステック",
+          "sourceUrl": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/120900201/"
+        },
+        {
+          "id": "2026-12-19-ai-10",
+          "star": false,
+          "headline": "LLMの事前学習が「再加速」、2027年には未知の領域へ",
+          "summary": "スケーリング頭打ち論が広がっていたが、計算効率の改善で再び加速との見方。",
+          "detail": "事前学習のスケーリングが頭打ちとの見方が一時広がったが、計算効率の改善などにより再び加速しており、2027年にはこれまでにない規模・性能のモデルが登場するとの見方が示されている。",
+          "sourceLabel": "日経クロステック",
+          "sourceUrl": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100111/121000193/"
+        }
+      ]
+    },
+    {
+      "title": "日本経済関連",
+      "articles": [
+        {
+          "id": "2026-12-19-econ-1",
+          "star": true,
+          "headline": "日銀、政策金利を1.5%に利上げ",
+          "summary": "年3回の利上げは37年ぶり、1.5%は約31年ぶりの高水準。",
+          "detail": "日銀は18日の決定会合で政策金利を0.25%引き上げ1.5%程度とすることを賛成多数で決定。1年に3回の利上げは1989年以来37年ぶりで、1.5%は1995年4月以来約31年ぶりの高水準。植田総裁は為替動向を金融政策判断の重要な要因と位置付け、円安による物価の上振れリスクを注視する姿勢を示した。今後のペースは「会合ごとに判断する」としている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121800189&g=eco"
+        },
+        {
+          "id": "2026-12-19-econ-2",
+          "star": false,
+          "headline": "来年も利上げ継続観測、バブル期並みのハイペース",
+          "summary": "市場では来年も年3回程度の利上げが続くとの見方が広がっている。",
+          "detail": "インフレ加速への警戒感を背景に、日銀が来年も年3回程度のハイペースで利上げを続けるとの観測が市場で強まっている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801213&g=eco"
+        },
+        {
+          "id": "2026-12-19-econ-3",
+          "star": false,
+          "headline": "3メガ銀、普通預金金利を0.6%に引き上げ",
+          "summary": "35年ぶりの水準。日銀の利上げを受けた対応。",
+          "detail": "日銀の政策金利引き上げを受け、3メガバンクは普通預金金利を0.6%に引き上げると発表した。この水準は35年ぶりとなる。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801261&g=eco"
+        },
+        {
+          "id": "2026-12-19-econ-4",
+          "star": false,
+          "headline": "住宅ローン、固定型に注目集まる",
+          "summary": "利上げ年3回で変動型への警戒感が強まっている。",
+          "detail": "日銀の利上げペース加速を受け、住宅ローン利用者の間で金利上昇リスクの低い固定型への関心が高まっている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801236&g=eco"
+        },
+        {
+          "id": "2026-12-19-econ-5",
+          "star": false,
+          "headline": "円に底堅さ、日銀会合後に160円台",
+          "summary": "利上げ路線が円売りに歯止めをかけている。",
+          "detail": "日銀の利上げ決定を受け、円売りの勢いが弱まり1ドル=160円台で底堅く推移している。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOFL180FHTY6A211C2000000/"
+        },
+        {
+          "id": "2026-12-19-econ-6",
+          "star": false,
+          "headline": "日本の鉄鋼無税枠、1割超拡大——EUと大筋合意",
+          "summary": "来年1月から適用される見通し。",
+          "detail": "日本とEUは鉄鋼の無税輸入枠を1割超拡大することで大筋合意し、来年1月から適用される見通しとなった。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121900323&g=eco"
+        },
+        {
+          "id": "2026-12-19-econ-7",
+          "star": false,
+          "headline": "ベア1万5000円要求へ——27年春闘、全トヨタ労連",
+          "summary": "具体額の明示は7年ぶりの水準。",
+          "detail": "全トヨタ労働組合連合会は2027年春闘でベースアップとして1万5000円を要求する方針を固めた。具体額の明示は7年ぶり。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801163&g=eco"
+        },
+        {
+          "id": "2026-12-19-econ-8",
+          "star": false,
+          "headline": "ソニーフィナンシャルグループ社長の進退焦点に",
+          "summary": "金銭詐取問題で行政処分も避けられない情勢。",
+          "detail": "金銭詐取問題を受け、ソニーフィナンシャルグループの遠藤社長の進退が焦点となっており、行政処分も避けられない情勢となっている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121800991&g=eco"
+        },
+        {
+          "id": "2026-12-19-econ-9",
+          "star": false,
+          "headline": "地方税収の偏在是正、土壇場で決着",
+          "summary": "2027年度税制改正で、抵抗する東京都への配慮措置を盛り込み決着。",
+          "detail": "焦点となっていた地方税収の偏在是正をめぐり、抵抗していた東京都への「見返り」となる配慮措置を盛り込む形で土壇場で決着した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121800835&g=eco"
+        },
+        {
+          "id": "2026-12-19-econ-10",
+          "star": false,
+          "headline": "AI相場「逆転現象」にらむ、日本に機会も",
+          "summary": "AI関連銘柄の評価が過少から過剰へ転換するリスクを市場が意識。",
+          "detail": "AI関連銘柄への投資姿勢が「過少評価」から「過剰評価」へ転換するリスクが市場で意識される中、出遅れていた日本市場に相対的な投資機会があるとの見方が出ている。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQODK183860Y6A211C2000000/"
+        }
+      ]
+    },
+    {
+      "title": "日本政治関連",
+      "articles": [
+        {
+          "id": "2026-12-19-pol-1",
+          "star": true,
+          "headline": "政府、安保3文書を改定——初の防衛産業戦略を策定",
+          "summary": "「総合的な国力」向上を掲げ、AI活用や防衛装備品の生産能力強化を官民で推進。",
+          "detail": "政府は18日の閣議で安全保障関連3文書を改定し、激変する安保環境を踏まえ「総合的な国力」を高める方針を掲げた。AIなど民間先端技術の活用や防衛装備品の生産能力強化に官民で取り組むとし、国家安全保障戦略では中国を「最大の戦略的な挑戦」と位置付けた。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUA179YJ0X11C26A2000000/"
+        },
+        {
+          "id": "2026-12-19-pol-2",
+          "star": false,
+          "headline": "フィリピン、日本の安保3文書改定を歓迎",
+          "summary": "両国間の防衛協力が「拡大」するとして歓迎の意を表明。",
+          "detail": "フィリピン政府は日本の安保3文書改定について、両国間の防衛協力が拡大するとして歓迎の意を示した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121900347&g=pol"
+        },
+        {
+          "id": "2026-12-19-pol-3",
+          "star": false,
+          "headline": "米国、日本の安保3文書改定を支持",
+          "summary": "トランプ氏は防衛費GDP比3%目標に異論なしか、一部認識のずれも。",
+          "detail": "米政府は日本の安保3文書改定を支持する姿勢を示した。トランプ大統領は防衛費のGDP比3%目標について異論がないとみられる一方、認識のずれも指摘されている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801005&g=pol"
+        },
+        {
+          "id": "2026-12-19-pol-4",
+          "star": false,
+          "headline": "中国、日本の安保3文書改定に抗議",
+          "summary": "「再軍事化阻止」を訴え、核保有の可能性にも警戒感。",
+          "detail": "中国政府は日本の安保3文書改定を「再軍事化」だとして抗議。日本の核保有の可能性についても、台湾統一への障害になりうるとして警戒感を示した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121900215&g=pol"
+        },
+        {
+          "id": "2026-12-19-pol-5",
+          "star": false,
+          "headline": "ロシア、日本の安保3文書改定を非難",
+          "summary": "「明白な軍事化」だとして防衛費増額も批判。",
+          "detail": "ロシア政府は日本の安保3文書改定を「明白な軍事化」だと非難し、防衛費増額についても批判した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801282&g=pol"
+        },
+        {
+          "id": "2026-12-19-pol-6",
+          "star": false,
+          "headline": "北朝鮮、安保3文書は「原潜保有を企図」と非難",
+          "summary": "「先制攻撃が本質」と批判。",
+          "detail": "北朝鮮は日本の安保3文書改定について原子力潜水艦の保有を企図したものだとし、その本質は先制攻撃にあると非難した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801183&g=pol"
+        },
+        {
+          "id": "2026-12-19-pol-7",
+          "star": false,
+          "headline": "非核三原則は維持、原潜導入は「予断なく検討」——高市首相",
+          "summary": "安保3文書改定後も政府の立場は変更しないと説明。",
+          "detail": "高市首相は安保3文書改定後も非核三原則について政府の立場を変更しないと説明する一方、原子力潜水艦の導入については予断を持たずに検討する考えを示した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801133&g=pol"
+        },
+        {
+          "id": "2026-12-19-pol-8",
+          "star": false,
+          "headline": "野党、安保3文書改定の財源論点に懸念",
+          "summary": "防衛財源の三原則の扱いを問題視。",
+          "detail": "野党各党は安保3文書改定に伴う防衛費増額の財源確保をめぐり、財源の三原則の扱いに懸念を示した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801232&g=pol"
+        },
+        {
+          "id": "2026-12-19-pol-9",
+          "star": false,
+          "headline": "防衛力強化、増税議論は先送り",
+          "summary": "税収上振れ頼みの構図に危うさとの指摘。",
+          "detail": "安保3文書改定に伴う防衛力強化の財源をめぐり、増税を伴う本格的な財源確保の議論は先送りされ、税収の上振れに依存する構図の危うさが指摘されている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801010&g=pol"
+        },
+        {
+          "id": "2026-12-19-pol-10",
+          "star": false,
+          "headline": "高市首相、ガソリン175円に抑制",
+          "summary": "電気料金補助は「3月まで」延長。",
+          "detail": "高市首相はガソリン価格を175円程度に抑える方針を示すとともに、電気料金への補助を来年3月まで延長する考えを明らかにした。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026121801164&g=pol"
+        }
+      ]
+    }
+  ]
+}
