@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-22",
+  "sections": [
+    {
+      "title": "AI業界・技術関連",
+      "articles": [
+        {
+          "id": "2026-12-22-ai-1",
+          "star": true,
+          "headline": "Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を公開",
+          "summary": "価格据え置きでベンチマークは前世代から向上。年末年始は利用枠が実質2倍になるキャンペーンも実施。",
+          "detail": "12月21日（現地時間）に公開。API価格はOpusが入出力100万トークンあたり4ドル／20ドル、Sonnetが2ドル／10ドルで前バージョンと同じ。12月22日〜1月4日の期間はPro・Max・Ultra・Teamなどの利用上限に対する消費が半分としてカウントされ、実質2倍使える。",
+          "sourceLabel": "ITmedia／Anthropic公式",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/"
+        },
+        {
+          "id": "2026-12-22-ai-2",
+          "star": true,
+          "headline": "OpenAI、先行提供プログラム「Voyager」始動——第1弾モデル「GPT-Ada」発表",
+          "summary": "一般公開前の最先端モデルを一部企業・研究機関に先行提供する枠組み。第1弾のGPT-Adaは半導体設計などで活用。",
+          "detail": "GPT-Adaは64ビットRISC-V CPUコア設計で推定性能が基準の平均5.0倍に達したとされ、ソフトウェア開発・3Dゲーム制作・ロボット制御・物理学研究への応用も想定。一般向けChatGPTではなく、Voyager参加企業がCodexやAPI経由で利用でき、GitHubも一部顧客向けに非公開プレビューを開始。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/"
+        },
+        {
+          "id": "2026-12-22-ai-3",
+          "star": true,
+          "headline": "ロボット制御ソフトのMujin、約268億円を調達",
+          "summary": "デンソーなど出資、国産「フィジカルAI」の製造業への導入拡大を目指す。",
+          "detail": "第三者割当増資（約112億円、みずほキャピタル等7社）と借り入れ（約156億円、みずほ銀行等）で調達。出資者にはデンソーやヒューリックが含まれ、AIでロボットを動かす「フィジカルAI」の国内外製造業への導入を広げる方針。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOUC187XK0Y6A211C2000000/"
+        },
+        {
+          "id": "2026-12-22-ai-4",
+          "star": false,
+          "headline": "Anthropic、AIの自己改善に「速度制限」を試験導入",
+          "summary": "新モデル公開後14日間、能力向上研究には使わせず安全性関連作業に限定。",
+          "detail": "AIが自らのAI開発を加速させる「再帰的自己改善」に歯止めをかける試験的措置。モデルが次世代モデルを次々生む速度が人間の検証能力を超えないようにする狙いで、試験の結果、能力向上研究への利用割合は約0.3%に抑制され、前モデル同期間の約12%から大幅減少した。",
+          "sourceLabel": "Anthropic公式",
+          "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+          "id": "2026-12-22-ai-5",
+          "star": false,
+          "headline": "Anthropic、「Claude憲法」改定版（v2）を公開",
+          "summary": "文書を短縮・明確化し、他AIエージェントとの協働に関する節を新設。",
+          "detail": "2026年1月のv1と内容はおおむね近く、日常的な振る舞いが大きく変わるわけではない。主な改定は文書の大幅な短縮、表現の明確化、他のAIエージェントと協働する自律的な作業についての新節の追加。",
+          "sourceLabel": "Anthropic公式",
+          "sourceUrl": "https://www.anthropic.com/news/updating-claudes-constitution"
+        },
+        {
+          "id": "2026-12-22-ai-6",
+          "star": false,
+          "headline": "Meta、パーソナルAIエージェントの新機能「Muse Network」を発表",
+          "summary": "家族・友人・同僚のMuse同士が連携し、日程調整や共同作業を代行。",
+          "detail": "接続相手はFacebookの友達かInstagramの相互フォロワーに限られ、双方の承認が必要。情報共有範囲は相手ごとに設定でき、エージェント間通信は暗号化、Meta側は中継や復号鍵の保持をしないとされる。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/"
+        },
+        {
+          "id": "2026-12-22-ai-7",
+          "star": false,
+          "headline": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表",
+          "summary": "出力トークンを抑えつつ従来モデルを上回る性能を訴求。",
+          "detail": "既存モデル「Mythos」「Titanium」超えをうたい、サイバーセキュリティ用途に特化した設計となっている。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/"
+        },
+        {
+          "id": "2026-12-22-ai-8",
+          "star": false,
+          "headline": "Google、コーディング支援ツール「Antigravity」にスマホ版を追加",
+          "summary": "クラウド上でエージェントを実行し、ローカルマシンを遠隔操作できる。",
+          "detail": "スマートフォンからクラウド経由でAIエージェントを実行でき、ローカルマシンの遠隔操作にも対応する。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/"
+        },
+        {
+          "id": "2026-12-22-ai-9",
+          "star": false,
+          "headline": "Amazon、AIアシスタント「Instinct」とのショッピング連携を発表",
+          "summary": "決済はAmazon経由で完結する仕組み。",
+          "detail": "AIアシスタント「Instinct」と提携し、ショッピング体験を統合。決済はAmazonを通じて行われる。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/"
+        },
+        {
+          "id": "2026-12-22-ai-10",
+          "star": false,
+          "headline": "AI文字起こし「Notta」、サイバー攻撃検知で2日間停止後に復旧",
+          "summary": "12月20日から停止していたが22日朝に復旧、顧客データへの影響は調査中。",
+          "detail": "外部からの攻撃を検知し12月20日からサービスを一時停止。22日午前5時24分に復旧し、停止前後のデータは確認できる状態。顧客データへの影響は調査中で、確認でき次第公表するとしている。",
+          "sourceLabel": "ITmedia",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/"
+        }
+      ]
+    },
+    {
+      "title": "日本経済関連",
+      "articles": [
+        {
+          "id": "2026-12-22-econ-1",
+          "star": true,
+          "headline": "米下院、AI半導体の「輸出管理近代化法案」を可決",
+          "summary": "上院も可決済みで大統領署名を経て成立見込み。東京エレクトロンなど関連株が下落。",
+          "detail": "規制の抜け穴封じと密輸防止を狙った法案で、上院は12月20日に可決済み。半導体製造装置メーカーなど日本の関連企業の株価にも影響が及んだ。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOGN21BFL0R21C26A2000000/"
+        },
+        {
+          "id": "2026-12-22-econ-2",
+          "star": true,
+          "headline": "損保ジャパン・ノジマで個人情報漏えい、最大2757万件・1848万件規模",
+          "summary": "いずれも委託先・社内システムへの不正アクセスが原因。現時点で不正利用は未確認。",
+          "detail": "損保ジャパンは委託先サーバーへの不正アクセスで保険契約者の氏名・住所等最大2757万件が流出した恐れがあると発表。ノジマも社内の分析システムへの不正アクセスでモバイルサービス会員の最大1848万件の流出可能性を公表した（11月にも約700万件の流出が判明済み）。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100983&g=eco"
+        },
+        {
+          "id": "2026-12-22-econ-3",
+          "star": false,
+          "headline": "三井住友信託銀行、最大377万件の個人情報流出の可能性",
+          "summary": "確定拠出年金関連システムへの不正アクセスを18日に検知。",
+          "detail": "加入者約360万件の氏名・基礎年金番号や、積立貯蓄申込者約17万件の氏名・暗証番号が対象。キャッシュカード暗証番号850件も含まれるが、現時点で悪用の事実は見つかっていない。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122200444&g=eco"
+        },
+        {
+          "id": "2026-12-22-econ-4",
+          "star": false,
+          "headline": "ソニー、タムロンへの買収提案を撤回",
+          "summary": "協議長期化を避け、両社の良好な関係維持を優先。",
+          "detail": "ソニーは7月にタムロンの完全子会社化を目指す非拘束的提案をしていたが撤回。タムロンは22日、ソニーから撤回の連絡を受けたと発表した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122200446&g=eco"
+        },
+        {
+          "id": "2026-12-22-econ-5",
+          "star": false,
+          "headline": "JTと米アルトリア、英インペリアルへの買収提案を6兆円に引き上げも4度目の拒否",
+          "summary": "インペリアル・ブランズ側が再度提案を拒否。",
+          "detail": "JTと米アルトリアは英インペリアル・ブランズへの買収提案を6兆円規模に引き上げたが、インペリアル側はこれを4度目となる拒否とした。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/list?g=eco"
+        },
+        {
+          "id": "2026-12-22-econ-6",
+          "star": false,
+          "headline": "大和証券グループ、暗号資産事業に本格参入へ",
+          "summary": "社長が「証券と親和性がある」と説明。",
+          "detail": "大和証券グループ本社の社長が、暗号資産事業への本格参入方針を明らかにした。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/list?g=eco"
+        },
+        {
+          "id": "2026-12-22-econ-7",
+          "star": false,
+          "headline": "自動運転技術、AIで進化——一般道でも手放し運転へ",
+          "summary": "2027年度以降、大手各社がAI運転支援システムを順次投入。",
+          "detail": "日産はミニバン「エルグランド」に英Wayve製システムを搭載し都心での手放し走行試験を完了。トヨタは2028年から自社AIを量産車に搭載予定、ホンダも新型「ヴェゼル」に他社システムを採用する。米中では既にロボタクシーが運行している。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100623&g=eco"
+        },
+        {
+          "id": "2026-12-22-econ-8",
+          "star": false,
+          "headline": "政府、12月の月例経済報告で総合判断を据え置き",
+          "summary": "「緩やかに回復」を維持。AI・半導体需要が企業活動を押し上げ。",
+          "detail": "AI・半導体需要が企業活動を押し上げる一方、物価高が家計支出の重荷となり、企業と家計の回復ペースの乖離が指摘された。企業マインドは2カ月ぶりに上方修正、設備投資は「持ち直している」を維持、個人消費は「足踏み」とされた。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100906&g=pol"
+        },
+        {
+          "id": "2026-12-22-econ-9",
+          "star": false,
+          "headline": "ソフトバンクグループ株が反落——米アンソロピック株安の影響波及",
+          "summary": "22日午前、前日比2.87%安の4390円を記録。",
+          "detail": "前日21日の米株式市場でAnthropic株が4.23%下落したことが背景とされ、この株安がソフトバンクグループ株にも波及したと伝えられている。",
+          "sourceLabel": "日本経済新聞",
+          "sourceUrl": "https://www.nikkei.com/article/DGXZQOFL220I50S6A221C2000000/"
+        },
+        {
+          "id": "2026-12-22-econ-10",
+          "star": false,
+          "headline": "EUの「欧州製」優遇ルール、日本製EV部品巡り年内合意を断念",
+          "summary": "議長国アイルランドの修正案も調整不足で、協議は来年に持ち越し。",
+          "detail": "補助金・公共調達で欧州製品を優遇する「産業加速法案」を巡り、議長国アイルランドは日韓製EV部品（電池除く）を2030年まで欧州製と同等に扱う修正案を示したが合意に至らず。日韓製の完成車は引き続き優遇対象外で、協議は来年1月から次期議長国リトアニアに引き継がれる。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100960&g=eco"
+        }
+      ]
+    },
+    {
+      "title": "日本政治関連",
+      "articles": [
+        {
+          "id": "2026-12-22-pol-1",
+          "star": true,
+          "headline": "陸自3尉死亡問題、小泉防衛相に「重大事案」報告",
+          "summary": "9月の死亡事案で人為的行為の可能性を示す報告が防衛相に上がっていたことが判明。",
+          "detail": "9月24日に自衛隊員による私的な「訓練」中に3等陸尉が死亡。陸上幕僚監部は9月25日の死亡報告に続き、9月27日に人為的行為が原因の可能性がある「特別速報」、10月19日に指導的立場だった隊員4人への家宅捜索の報告を防衛相に送付していた。小泉防衛相は12月8日の表面化後に詳細を把握したと説明しており、野党は初動対応とシビリアンコントロールへの懸念を指摘している。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100958&g=pol"
+        },
+        {
+          "id": "2026-12-22-pol-2",
+          "star": true,
+          "headline": "マイナポータル、不正アクセスで一部機能停止",
+          "summary": "引っ越しに伴う転入・転出届などの手続きが19日から停止。",
+          "detail": "古川デジタル相が22日の閣議後会見で公表。政府が原因と影響範囲を調査中で、早期復旧を急いでいる。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122200590&g=eco"
+        },
+        {
+          "id": "2026-12-22-pol-3",
+          "star": false,
+          "headline": "中国軍、日本の安保3文書改定を警戒",
+          "summary": "新型潜水艦の建造計画などを「軍拡競争を招く」と非難。",
+          "detail": "機関紙「解放軍報」で、長距離ミサイル垂直発射装置を備えた新型潜水艦の建造計画や原子力潜水艦導入検討を批判。中国外務省も「専守防衛から逸脱」と抗議しており、昨年11月の高市首相の台湾有事答弁以降、中国側の神経質な反応が続いている。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100799&g=pol"
+        },
+        {
+          "id": "2026-12-22-pol-4",
+          "star": false,
+          "headline": "2027年度の地方交付税、過去最大70兆円超へ",
+          "summary": "2000年度の過去最高21.4兆円を上回り9年連続の増加見通し。",
+          "detail": "総務省・財務省が調整中。公共投資や公務員給与、社会保障費の増加が押し上げ要因で、23日ごろの折衝で最終決定する見通し。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122101059&g=eco"
+        },
+        {
+          "id": "2026-12-22-pol-5",
+          "star": false,
+          "headline": "衆院比例定数「31削減」法案、今国会成立の公算",
+          "summary": "与党と立民が22日の参院特別委審議入りで合意。",
+          "detail": "23日に特別委採決、参院本会議での成立を目指す。野党要求の陸自3尉死亡問題に関する高市首相出席の予算委集中審議は、閉会後から通常国会召集までの間に実施する方針。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100252&g=pol"
+        },
+        {
+          "id": "2026-12-22-pol-6",
+          "star": false,
+          "headline": "沖縄振興予算3000億円、6年ぶりに回復",
+          "summary": "政府が2027年度に3032億円を計上する方針。",
+          "detail": "9月の知事選で自民党推薦の古謝玄太氏が当選し12年ぶりに保守系県政が誕生したことが背景。葉梨沖縄担当相は古謝知事の要請を踏まえたと説明している。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100943&g=pol"
+        },
+        {
+          "id": "2026-12-22-pol-7",
+          "star": false,
+          "headline": "高市首相、政労使会議で高水準の賃上げ継続を要請",
+          "summary": "2027年春闘に向け、物価上昇に負けない賃上げを求める。",
+          "detail": "中小企業の価格転嫁や公正取引慣行の環境整備の重要性を強調。連合は6%程度（下限5%）を目指すが、5%到達組合は半数に満たないと執行部が指摘した。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100918&g=pol"
+        },
+        {
+          "id": "2026-12-22-pol-8",
+          "star": false,
+          "headline": "外国代理人制度、取材・研究の除外は「慎重検討」",
+          "summary": "有識者会議が提言骨子を公表、高市政権のスパイ防止法制の一環。",
+          "detail": "「外国影響力活動透明化制度」に改称予定で、登録対象は外国からの指示・日本の選挙や政策への影響・政治家等への働きかけの3要件全てに該当する場合に限定する方向。1月の会合で最終提言をまとめる。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122100834&g=pol"
+        },
+        {
+          "id": "2026-12-22-pol-9",
+          "star": false,
+          "headline": "政府、「パワーGX戦略」を決定",
+          "summary": "次世代太陽電池を5年集中導入、洋上風力も加速。",
+          "detail": "脱炭素と安定供給の両立を目指し、2027〜2031年を軽量・柔軟なペロブスカイト太陽電池の集中導入期間と位置付け、3年で2万件超（主に公共施設）の設置、2040年に全国20ギガワットを目標。洋上風力の最適立地を早める「重点促進区域」（仮称）も新設する。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122101013&g=pol"
+        },
+        {
+          "id": "2026-12-22-pol-10",
+          "star": false,
+          "headline": "民主改革・野間氏が離党届——新党「自由党」参加へ",
+          "summary": "小沢一郎氏系の新党に合流する見通し。",
+          "detail": "衆院鹿児島3区選出の野間健氏が離党届を提出し、羽田次郎参院議員が旗揚げする新党「自由党」（年内発足予定）に参加する見通し。",
+          "sourceLabel": "時事通信",
+          "sourceUrl": "https://www.jiji.com/jc/article?k=2026122200608&g=pol"
+        }
+      ]
+    }
+  ]
+}
